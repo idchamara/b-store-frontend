@@ -158,8 +158,16 @@ export default function LoginPage() {
             {loading ? "Logging In..." : "Login with Google"}
         </button>
 
+        {/* Forget Password */}
+        <Link
+            to="/forgot-password"
+            className="text-xs mt-4 text-red-500 hover:text-red-400 font-bold ml-1 transition"
+        >
+            Forgot Password?
+        </Link>
+
         {/* Register Link */}
-        <p className="text-gray-300 text-xs mt-8 text-center">
+        <p className="text-gray-300 text-xs mt-4 text-center">
 
           Don't have an account yet?
 
