@@ -10,6 +10,7 @@ import ProductOverview from './pages/client/productOverview'
 import CartPage from './pages/client/cart'
 import ChechoutPage from './pages/client/checkout'
 import { GoogleOAuthProvider } from '@react-oauth/google'
+import ForgetPassword from './pages/client/forgetPassword'
 
 function App() {
 
@@ -27,6 +28,7 @@ function App() {
           <Route path="/admin/*" element={<AdminPage/>}/>
           <Route path="/login" element={<LoginPage/>}/>
           <Route path="/register" element={<RegisterPage/>}/>
+          <Route path="/forgot-password" element={<ForgetPassword/>}/>
         <Route path="/*" element={<h1>404 Not Found</h1>}/> {/*Any other links*/}
         </Routes>
 
