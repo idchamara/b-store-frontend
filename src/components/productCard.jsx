@@ -7,7 +7,7 @@ export default function ProductCard(props){
     return(
         <Link 
         to={/overview/+product.productId}
-        className="group w-[280px] h-[400px] m-4 bg-red-950/20 border border-red-500/20 rounded-2xl overflow-hidden hover:border-red-500/60 hover:shadow-[0_0_25px_rgba(220,38,38,0.15)] transition-all duration-300"
+        className="group m-4 bg-red-950/20 border border-red-500/20 rounded-2xl overflow-hidden hover:border-red-500/60 hover:shadow-[0_0_25px_rgba(220,38,38,0.15)] transition-all duration-300"
         >
             {/* Product Image */}
             <div className="h-[240px] bg-black/40 overflow-hidden relative">
